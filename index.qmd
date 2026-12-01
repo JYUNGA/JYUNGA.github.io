@@ -1,0 +1,30 @@
+---
+title: "Portal de Asignaturas"
+---
+
+::: {.portal-intro}
+Tres asignaturas, tres sitios. Toca una tarjeta para entrar.
+:::
+
+```{=html}
+<div class="portal-grid">
+  <a class="portal-card portal-card--fluidos" href="https://jyunga.github.io/mecanica-fluidos/">
+    <span class="portal-card__num">01</span>
+    <span class="portal-card__title">Mecánica de Fluidos</span>
+    <span class="portal-card__desc">Hidrostática, hidrodinámica y pérdidas de carga</span>
+    <span class="portal-card__cta">Entrar →</span>
+  </a>
+  <a class="portal-card portal-card--topografia" href="https://jyunga.github.io/topografia/">
+    <span class="portal-card__num">02</span>
+    <span class="portal-card__title">Topografía y SIG</span>
+    <span class="portal-card__desc">Altimetría, poligonales y sistemas de información geográfica</span>
+    <span class="portal-card__cta">Entrar →</span>
+  </a>
+  <a class="portal-card portal-card--rurales" href="https://jyunga.github.io/construcciones-rurales/">
+    <span class="portal-card__num">03</span>
+    <span class="portal-card__title">Construcciones Rurales</span>
+    <span class="portal-card__desc">Materiales, predimensionamiento e infraestructura agropecuaria</span>
+    <span class="portal-card__cta">Entrar →</span>
+  </a>
+</div>
+```

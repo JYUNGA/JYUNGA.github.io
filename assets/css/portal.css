@@ -1,0 +1,131 @@
+/* ==================================================================
+   Portal de asignaturas: tarjetas táctiles, móvil primero
+   ================================================================== */
+
+/* --- Introducción ----------------------------------------------- */
+.portal-intro {
+  max-width: 44rem;
+  margin: 0 auto 1.75rem;
+  text-align: center;
+  font-size: 1.05rem;
+}
+
+/* --- Rejilla: una columna en móvil ------------------------------ */
+.portal-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* --- Tarjeta base: área táctil amplia --------------------------- */
+.portal-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.2rem;
+  min-height: 150px;              /* muy por encima de los 44 px recomendados */
+  padding: 1.25rem 1.4rem;
+  border-radius: 1rem;
+  text-decoration: none !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.portal-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+.portal-card:active {
+  transform: scale(0.98);
+}
+
+.portal-card:focus-visible {
+  outline: 3px solid #ffd43b;
+  outline-offset: 3px;
+}
+
+/* --- Partes de la tarjeta --------------------------------------- */
+.portal-card__num {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  opacity: 0.85;
+}
+
+.portal-card__title {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.portal-card__desc {
+  font-size: 0.92rem;
+  opacity: 0.9;
+}
+
+.portal-card__cta {
+  margin-top: 0.6rem;
+  font-weight: 600;
+}
+
+/* --- Color por asignatura --------------------------------------- */
+.portal-card--fluidos {
+  background: linear-gradient(135deg, #1f6feb, #0b3d91);
+}
+
+.portal-card--topografia {
+  background: linear-gradient(135deg, #2f9e44, #1b5e20);
+}
+
+.portal-card--rurales {
+  background: linear-gradient(135deg, #d9480f, #8a2b06);
+}
+
+/* --- Escritorio: tres columnas ---------------------------------- */
+@media (min-width: 768px) {
+  .portal-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+
+  .portal-card {
+    min-height: 190px;
+  }
+}
+
+/* --- Móvil: dedos, no punteros ---------------------------------- */
+@media (max-width: 575.98px) {
+  #quarto-document-content {
+    padding-left: 0.85rem;
+    padding-right: 0.85rem;
+  }
+
+  h1.title {
+    font-size: 1.6rem;
+  }
+
+  .portal-card {
+    min-height: 165px;
+    padding: 1.15rem 1.2rem;
+  }
+
+  .portal-card__title {
+    font-size: 1.35rem;
+  }
+}
+
+/* --- Proyector: tarjetas grandes y centradas -------------------- */
+@media (min-width: 1200px) {
+  .portal-intro {
+    font-size: 1.15rem;
+  }
+
+  .portal-card__title {
+    font-size: 1.6rem;
+  }
+}

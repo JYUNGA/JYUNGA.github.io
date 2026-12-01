@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Portal de Asignaturas"
+  description: "Acceso a los sitios de Mecánica de Fluidos, Topografía y SIG, y Construcciones Rurales."
+  site-url: "https://jyunga.github.io/"
+  repo-url: "https://github.com/JYUNGA/JYUNGA.github.io"
+  repo-actions: [source]
+
+format:
+  html:
+    lang: es
+    theme:
+      light: cosmo
+      dark: darkly
+    css: assets/css/portal.css
+    toc: false
+    page-layout: full
+    link-external-newwindow: false
+
+editor: source
